@@ -1,0 +1,144 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    color: #333333;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 40px;
+    line-height: 1.6;
+}
+
+h1 {
+    background-color: #14263d;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    border-radius: 8px;
+    font-size: 36px;
+}
+
+h2 {
+    color: #14263d;
+    border-bottom: 2px solid #14263d;
+    padding-bottom: 8px;
+    margin-top: 35px;
+}
+
+h3 {
+    color: #34495e;
+    font-size: 19px;
+}
+
+p {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+strong {
+    color: #14263d;
+}
+
+a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #14263d;
+    text-decoration: underline;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 25px auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+@media (max-width: 600px) {
+    body {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 28px;
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    h3 {
+        font-size: 17px;
+    }
+
+    img {
+        width: 100%;
+    }
+}
+
+button {
+    background-color: #14263d;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    display: block;
+    margin-left: auto;
+}
+
+button:hover {
+    background-color: #34495e;
+}
+
+body.dark-mode {
+    background-color: #111827;
+    color: #e5e7eb;
+}
+
+.dark-mode h1 {
+    background-color: #1e293b;
+}
+
+.dark-mode h2 {
+    color: #93c5fd;
+    border-bottom-color: #93c5fd;
+}
+
+.dark-mode h3 {
+    color: #cbd5e1;
+}
+
+.dark-mode strong {
+    color: #93c5fd;
+}
+
+.dark-mode a {
+    color: #60a5fa;
+}
+
+.dark-mode a:hover {
+    color: white;
+}
+
+.dark-mode button {
+    background-color: #374151;
+}
+
+.dark-mode button:hover {
+    background-color: #4b5563;
+}
